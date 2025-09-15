@@ -1,0 +1,30 @@
+h1{
+    color: darkcyan;
+    font-size: 50px;
+    background-color: aquamarine;
+    text-align: center;
+}
+
+p{
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    background-color: rgb(10, 136, 209);
+}
+
+p2{
+    color: rgb(145, 255, 0);
+    font-size: 50px;
+    background-color: rgb(255, 2, 2);
+}
+
+h2{
+    color: darkcyan;
+    font-size: 50px;
+    background-color: rgba(247, 222, 5, 0.219);
+}
+h3{
+    color: brown;
+    font-size: 50px;
+    background-color: black;
+    text-align: right;
+}
